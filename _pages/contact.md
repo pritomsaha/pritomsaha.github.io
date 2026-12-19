@@ -9,5 +9,4 @@ redirect_from:
 
 {% include base_path %}
 
-* sapritom [at] amazon [dot] com
 * akash [dot] pritomsaha95 [at] gmail [dot] com

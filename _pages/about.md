@@ -21,7 +21,8 @@ I am always glad to talk about evaluation of generated text. [Get in touch](/con
 
 
 ## Recent News
-**[01/2026]** Joined Amazon as **Applied Scientist II** (Prime Video & Amazon MGM Studios)
+**[12/2026]** One co-authored paper (COIN) accepted to **ICLR 2027**  
+**[01/2026]** Joined Amazon as **Applied Scientist II** (Prime Video & Amazon MGM Studios)  
 **[10/2025]** Successfully **defended my Ph.D.** in Computer Science at UIUC  
 **[08/2025]** One paper accepted to **EMNLP 2025 (Findings)**  
 **[05/2025]** Three papers accepted to **ACL 2025** — two in the Main Conference and one in the Findings  
