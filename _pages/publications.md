@@ -8,28 +8,25 @@ author_profile: true
 You can also find the publications on [my Google Scholar profile](https://scholar.google.com/citations?user=mBDDbmEAAAAJ).
 (\*equal contribution)
 
-## Publications
+## Recent Publications and Preprints
 
 1. Yu Song, Shivangi Agarwal, Duanshun Li, Sheikh Muhammad Sarwar, **Pritom Saha Akash**, Haiyang Zhang, and Hui Liu. COIN: Collaborative Intent for Efficient Reasoning in Native Generative Recommendation. International Conference on Learning Representations **(ICLR 2027)**.
-2. Youan Cong, **Pritom Saha Akash**, Cheng Wang, and Kevin Chen-Chuan Chang. Query Optimization for Parametric Knowledge Refinement in Retrieval-Augmented Large Language Models. Findings of Empirical Methods in Natural Language Processing **(EMNLP Findings 2025)**. [[pdf](https://arxiv.org/pdf/2411.07820)]
-3. **Pritom Saha Akash** and Kevin Chen-Chuan Chang. Understanding Cross-Domain Adaptation in Low-Resource Topic Modeling. Annual Meeting of the Association for Computational Linguistics **(ACL 2025)**.
-4. Lam Thanh Do, Aaditya Bodke, **Pritom Saha Akash**, and Kevin Chen-Chuan Chang. ERU-KG: Efficient Reference-aligned Unsupervised Keyphrase Generation. Annual Meeting of the Association for Computational Linguistics **(ACL 2025)**.
-5. Duy A. Nguyen, Rishi Kesav Mohan, Van Yang, **Pritom Saha Akash**, and Kevin Chen-Chuan Chang. MiniELM: A Lightweight and Adaptive Query Rewriting Framework for E-Commerce Search Optimization. Findings of the Association for Computational Linguistics **(ACL Findings 2025)**.
-6. **Pritom Saha Akash** and Kevin Chen-Chuan Chang. Enhancing Short-Text Topic Modeling with LLM-Driven Context Expansion and Prefix-Tuned VAEs. Findings of Empirical Methods in Natural Language Processing **(EMNLP Findings 2024)**.
-7. Kashob Kumar Roy, **Pritom Saha Akash**, Lucian Popa, and Kevin Chen-Chuan Chang. ConTReGen: Context-driven Tree-structured Retrieval for Open-domain Long-form Text Generation. Findings of Empirical Methods in Natural Language Processing **(EMNLP Findings 2024)**.
-8. Lam Do, **Pritom Saha Akash**, and Kevin Chen-Chuan Chang. Unsupervised Open-domain Keyphrase Generation. Annual Meeting of the Association for Computational Linguistics **(ACL 2023)**.
-9. **Pritom Saha Akash**, Jie Huang, and Kevin Chen-Chuan Chang. Coordinated Topic Modeling. Empirical Methods in Natural Language Processing **(EMNLP 2022)**.
-10. **Pritom Saha Akash**, Jie Huang, Kevin Chen-Chuan Chang, Yunyao Li, Lucian Popa, and ChengXiang Zhai. Domain Representative Keywords Selection: A Probabilistic Approach. Findings of the Association for Computational Linguistics **(ACL Findings 2022)**.
-
-## Preprints and Under Review
-
-1. Jiacheng Liang, **Pritom Saha Akash**, Phanideep Gampa, Xiaoyu Lu, Duanshun Li, Preetam Prabhu Srikar Dammu, Sheikh Muhammad Sarwar, and Haiyang Zhang. Intent-Q: Reinforced Query Generation for Decomposed Multi-Intent Retrieval. Manuscript in preparation, 2026.
 2. **Pritom Saha Akash**, Phanideep Gampa, Chao Shen, Ying Chen, and Sheikh Muhammad Sarwar. HIERA: Coordinated Evidence Integration for LLM-Based Relevance Assessment in Content Discovery. Under review, arXiv:2608.00785, 2026. [[pdf](https://arxiv.org/pdf/2608.00785)]
-3. Qihao Wang\*, **Pritom Saha Akash**\*, Varvara Kollia, Kevin Chen-Chuan Chang, Biwei Jiang, and Vadim Von Brzeski. On Recommending Category: A Cascading Approach. arXiv:2512.16033, 2025. [[pdf](https://arxiv.org/pdf/2512.16033)]
-4. **Pritom Saha Akash**, Kashob Kumar Roy, Lucian Popa, and Kevin Chen-Chuan Chang. Long-form Question Answering: An Iterative Planning-Retrieval-Generation Approach. arXiv:2311.09383, 2023. [[pdf](https://arxiv.org/pdf/2311.09383)]
-5. **Pritom Saha Akash**\*, Trisha Das\*, and Kevin Chen-Chuan Chang. TopicAdapt: An Inter-Corpora Topics Adaptation Approach. arXiv:2310.04978, 2023. [[pdf](https://arxiv.org/pdf/2310.04978)]
-6. **Pritom Saha Akash** and Kevin Chen-Chuan Chang. Exploring Variational Graph Auto-Encoders for Extract Class Refactoring Recommendation. arXiv:2203.08787, 2023. [[pdf](https://arxiv.org/pdf/2203.08787.pdf)]
-7. **Pritom Saha Akash**, Wei-Cheng Lai, and Po-Wen Lin. Online Aggregation based Approximate Query Processing: A Literature Survey. arXiv:2204.07125, 2022. [[pdf](https://arxiv.org/pdf/2204.07125.pdf)]
+3. Jiacheng Liang, **Pritom Saha Akash**, Phanideep Gampa, Xiaoyu Lu, Duanshun Li, Preetam Prabhu Srikar Dammu, Sheikh Muhammad Sarwar, and Haiyang Zhang. Intent-Q: Reinforced Query Generation for Decomposed Multi-Intent Retrieval. Manuscript in preparation, 2026.
+4. Qihao Wang\*, **Pritom Saha Akash**\*, Varvara Kollia, Kevin Chen-Chuan Chang, Biwei Jiang, and Vadim Von Brzeski. On Recommending Category: A Cascading Approach. arXiv:2512.16033, 2025. [[pdf](https://arxiv.org/pdf/2512.16033)]
+5. Youan Cong, **Pritom Saha Akash**, Cheng Wang, and Kevin Chen-Chuan Chang. Query Optimization for Parametric Knowledge Refinement in Retrieval-Augmented Large Language Models. Findings of Empirical Methods in Natural Language Processing **(EMNLP Findings 2025)**. [[pdf](https://arxiv.org/pdf/2411.07820)]
+6. **Pritom Saha Akash** and Kevin Chen-Chuan Chang. Understanding Cross-Domain Adaptation in Low-Resource Topic Modeling. Annual Meeting of the Association for Computational Linguistics **(ACL 2025)**.
+7. Lam Thanh Do, Aaditya Bodke, **Pritom Saha Akash**, and Kevin Chen-Chuan Chang. ERU-KG: Efficient Reference-aligned Unsupervised Keyphrase Generation. Annual Meeting of the Association for Computational Linguistics **(ACL 2025)**.
+8. Duy A. Nguyen, Rishi Kesav Mohan, Van Yang, **Pritom Saha Akash**, and Kevin Chen-Chuan Chang. MiniELM: A Lightweight and Adaptive Query Rewriting Framework for E-Commerce Search Optimization. Findings of the Association for Computational Linguistics **(ACL Findings 2025)**.
+9. **Pritom Saha Akash** and Kevin Chen-Chuan Chang. Enhancing Short-Text Topic Modeling with LLM-Driven Context Expansion and Prefix-Tuned VAEs. Findings of Empirical Methods in Natural Language Processing **(EMNLP Findings 2024)**.
+10. Kashob Kumar Roy, **Pritom Saha Akash**, Lucian Popa, and Kevin Chen-Chuan Chang. ConTReGen: Context-driven Tree-structured Retrieval for Open-domain Long-form Text Generation. Findings of Empirical Methods in Natural Language Processing **(EMNLP Findings 2024)**.
+11. **Pritom Saha Akash**, Kashob Kumar Roy, Lucian Popa, and Kevin Chen-Chuan Chang. Long-form Question Answering: An Iterative Planning-Retrieval-Generation Approach. arXiv:2311.09383, 2023. [[pdf](https://arxiv.org/pdf/2311.09383)]
+12. **Pritom Saha Akash**\*, Trisha Das\*, and Kevin Chen-Chuan Chang. TopicAdapt: An Inter-Corpora Topics Adaptation Approach. arXiv:2310.04978, 2023. [[pdf](https://arxiv.org/pdf/2310.04978)]
+13. Lam Do, **Pritom Saha Akash**, and Kevin Chen-Chuan Chang. Unsupervised Open-domain Keyphrase Generation. Annual Meeting of the Association for Computational Linguistics **(ACL 2023)**.
+14. **Pritom Saha Akash**, Jie Huang, and Kevin Chen-Chuan Chang. Coordinated Topic Modeling. Empirical Methods in Natural Language Processing **(EMNLP 2022)**.
+15. **Pritom Saha Akash**, Jie Huang, Kevin Chen-Chuan Chang, Yunyao Li, Lucian Popa, and ChengXiang Zhai. Domain Representative Keywords Selection: A Probabilistic Approach. Findings of the Association for Computational Linguistics **(ACL Findings 2022)**.
+16. **Pritom Saha Akash**, Wei-Cheng Lai, and Po-Wen Lin. Online Aggregation based Approximate Query Processing: A Literature Survey. arXiv:2204.07125, 2022. [[pdf](https://arxiv.org/pdf/2204.07125.pdf)]
+17. **Pritom Saha Akash** and Kevin Chen-Chuan Chang. Exploring Variational Graph Auto-Encoders for Extract Class Refactoring Recommendation. arXiv:2203.08787, 2022. [[pdf](https://arxiv.org/pdf/2203.08787.pdf)]
 
 ## Patents
 
