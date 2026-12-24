@@ -14,7 +14,7 @@ The PDF version of my CV can be found [here]({{ base_path }}/files/CV_PritomSaha
 ---
 
 ## Research Interests
-Natural Language Processing • LLM Evaluation • Retrieval-Augmented Generation • Information Retrieval • Recommender Systems
+LLM Evaluation • LLM Post-Training • Information Retrieval • Natural Language Processing
 
 ---
 
@@ -31,14 +31,20 @@ Natural Language Processing • LLM Evaluation • Retrieval-Augmented Generatio
 ## Research Experience
 * **Amazon, Prime Video & Amazon MGM Studios**, Seattle, WA, USA
   * Applied Scientist II (Jan. 2026 – Present)
+    * LLM and ML methods for Prime Video personalization, evaluation, and content discovery
   * Applied Scientist Intern (May 2025 – Aug. 2025)
+    * Multi-agent LLM relevance judgment for content discovery
   * Applied Scientist Intern (May 2024 – Aug. 2024)
+    * Multi-task knowledge distillation for efficient LLM-based content discovery
 * **IBM Research, Almaden Lab**, San Jose, CA, USA
   * Research Scientist Intern (May 2023 – Aug. 2023)
+    * Conversational AI and long-form question answering
 * **eBay Inc. (UIUC–eBay Research Co-op)**, Urbana, IL, USA
   * Ph.D. Student Researcher (Sep. 2022 – Dec. 2024)
+    * Search and recommender systems
 * **University of Illinois Urbana-Champaign**, Urbana, IL, USA
   * Graduate Research Assistant, advised by Prof. Kevin C. Chang (Aug. 2020 – Dec. 2025)
+    * Text mining and retrieval-augmented generation
 
 ## Other Experience
 * **Samsung R&D Institute Bangladesh**, Dhaka, Bangladesh
