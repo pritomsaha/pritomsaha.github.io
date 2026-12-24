@@ -24,7 +24,7 @@ You can also find the publications on [my Google Scholar profile](https://schola
 ## Preprints and Under Review
 
 1. Jiacheng Liang, **Pritom Saha Akash**, Phanideep Gampa, Xiaoyu Lu, Duanshun Li, Preetam Prabhu Srikar Dammu, Sheikh Muhammad Sarwar, and Haiyang Zhang. Intent-Q: Reinforced Query Generation for Decomposed Multi-Intent Retrieval. Manuscript in preparation, 2026.
-2. **Pritom Saha Akash**, Phanideep Gampa, Chao Shen, Ying Chen, and Sheikh Muhammad Sarwar. HIERA: Hierarchical Multi-Agent Relevance Assessment for Content Discovery Systems. Under review, 2026.
+2. **Pritom Saha Akash**, Phanideep Gampa, Chao Shen, Ying Chen, and Sheikh Muhammad Sarwar. HIERA: Coordinated Evidence Integration for LLM-Based Relevance Assessment in Content Discovery. Under review, arXiv:2608.00785, 2026. [[pdf](https://arxiv.org/pdf/2608.00785)]
 3. Qihao Wang\*, **Pritom Saha Akash**\*, Varvara Kollia, Kevin Chen-Chuan Chang, Biwei Jiang, and Vadim Von Brzeski. On Recommending Category: A Cascading Approach. arXiv:2512.16033, 2025. [[pdf](https://arxiv.org/pdf/2512.16033)]
 4. **Pritom Saha Akash**, Kashob Kumar Roy, Lucian Popa, and Kevin Chen-Chuan Chang. Long-form Question Answering: An Iterative Planning-Retrieval-Generation Approach. arXiv:2311.09383, 2023. [[pdf](https://arxiv.org/pdf/2311.09383)]
 5. **Pritom Saha Akash**\*, Trisha Das\*, and Kevin Chen-Chuan Chang. TopicAdapt: An Inter-Corpora Topics Adaptation Approach. arXiv:2310.04978, 2023. [[pdf](https://arxiv.org/pdf/2310.04978)]
