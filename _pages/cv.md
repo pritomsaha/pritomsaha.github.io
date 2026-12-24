@@ -35,7 +35,7 @@ LLM Evaluation • LLM Post-Training • Information Retrieval • Natural Langu
   * Applied Scientist Intern (May 2025 – Aug. 2025)
     * Multi-agent LLM relevance judgment for content discovery
   * Applied Scientist Intern (May 2024 – Aug. 2024)
-    * Multi-task distillation of LLM relevance judges for content discovery
+    * Multi-task knowledge distillation for efficient LLM-based content discovery
 * **IBM Research, Almaden Lab**, San Jose, CA, USA
   * Research Scientist Intern (May 2023 – Aug. 2023)
     * Conversational AI and long-form question answering
